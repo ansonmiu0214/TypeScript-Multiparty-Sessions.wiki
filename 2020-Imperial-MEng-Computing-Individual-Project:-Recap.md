@@ -81,7 +81,7 @@ Other use cases include:
 
 * [OnlineWallet](https://github.com/sessionstar/oopsla20-artifact/blob/master/examples/OnlineWallet/OnlineWallet.scr) \[[4](#online-wallet)\] - role `S` does not need to be involved if login failed, only explicitly connected on the success branch
 
-* [Ticket] - in the original paper \[[5](#ticket)\], the Bank role is always involved. We could give the Seller an extra choice -- `NO` (maybe if the buyer negotiates too many times), in which case the Bank would not need to be involved (in this branch)
+* [Ticket](https://github.com/sessionstar/oopsla20-artifact/blob/master/examples/Ticket/Ticket.scr) - in the original paper \[[5](#ticket)\], the Bank role is always involved. We could give the Seller an extra choice -- `NO` (maybe if the buyer negotiates too many times), in which case the Bank would not need to be involved (in this branch)
 
 ### 2️⃣ Multiple Node.js Endpoints
 
