@@ -7,7 +7,7 @@ This project was originally submitted in June 2020 in fulfilment of the [MEng Co
 
 The aim of this project is to integrate multiparty session types (MPST) in modern web development
 as well-typed endpoint web applications enjoy communication safety guarantees from MPST theory.
-Existing work \[[1](#mpst-purescript)\],\[[2](#fowler-mvu)\] either lack support for multiparty sessions,
+Existing work \[[1](#mpst-purescript)\]\[[2](#fowler-mvu)\] either lack support for multiparty sessions,
 or rely on practices that deviate from mainstream web programming (i.e. functional programming).
 
 ## 🔧 Current State
